@@ -63,6 +63,12 @@ jobs:
           NODE_ENV: test
         run: npm test -- --coverage
 
+
+      - name: Upload coverage
+        uses: codecov/codecov-action@v6
+        with:
+          files: ./coverage/lcov.info
+
       - name: Upload coverage reports
         uses: codecov/codecov-action@v6
         with:
